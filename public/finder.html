@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon Finder | Search</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript Library 1: Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.8/dist/chart.umd.min.js"></script>
+
+    <!-- JavaScript Library 2: SweetAlert2 -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="finder.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Pokemon Finder</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="finder.html" class="active">Finder</a>
+            <a href="help.html">Help</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Find Your Favorite Pokemon</h2>
+
+            <p>Enter a Pokemon name or Pokedex number.</p>
+
+            <form id="search-form">
+                <input
+                    type="text"
+                    id="pokemon-input"
+                    placeholder="Example: Pikachu or 25"
+                    aria-label="Pokemon name or number"
+                    required>
+
+                <button type="submit" class="button">
+                    Search
+                </button>
+            </form>
+        </section>
+
+        <section id="pokemon-result" hidden>
+            <div class="pokemon-grid">
+
+                <div class="pokemon-card">
+                    <img id="pokemon-image" alt="Pokemon">
+
+                    <h2 id="pokemon-name"></h2>
+
+                    <p id="pokemon-number"></p>
+
+                    <p id="pokemon-type"></p>
+
+                    <p id="pokemon-abilities"></p>
+
+                    <button id="save-button" class="button">
+                        Save to Favorites
+                    </button>
+                </div>
+
+                <div class="chart-card">
+                    <h2>Base Statistics</h2>
+                    <canvas id="stats-chart"></canvas>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="favorites-section">
+            <h2>Shared Favorites</h2>
+
+            <p>Explore Pokemon saved by our community.</p>
+
+            <div id="favorites-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Pokemon Finder | INST377 Final Project</p>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
